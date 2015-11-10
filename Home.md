@@ -16,8 +16,6 @@ In the course of P4All, AsTeRICS AT Modules is not a component but a whole frame
 * Use any joystick, keyboard, special mouse or special AT device as a joystick, keyboard or mouse to control a computer
 * Use EMG/EEG biosignal acquisition to trigger actions
 
-## Use your input modality of choice to do:
-
 ### Home automation
 * Switch on/off light
 * Control TV/Stereo
@@ -31,7 +29,7 @@ The following section explains several important concepts to understand and use 
 
 ### Definition ACS
 
-AsTeRICS Configuration Suite is a graphical editor for easy building and adapting “Assistive Technologies”. For this purpose you use sensors, actuators and processors, which are included in the software. You can connect these elements and build your own individual setup (also called a “model”), which is specially adapted for your needs, easily and fast.
+AsTeRICS Configuration Suite is a graphical editor for easy building and adapting “Assistive Technologies”. For this purpose you use sensors, actuators and processors, which are included in the software. You can connect these elements and build your own individual setup (also called a “model”), which is specially adapted for your needs, easily and fast. For more information on the ACS please refer to the AsTeRICS User Manual: http://www.asterics.eu/download/UserManual.pdf
 
 ### Definition ARE
 
@@ -57,4 +55,15 @@ The exact details of the interface are still to be defined and could be adapted 
 * Equinox OSGI
 
 ### User Interface
-* Java Swing UI
+* Java Swing based UI-elements including buttons, sliders, cellboard, text boxes, edit boxes, bar graphs, ...
+
+### License
+Originally, the AsTeRICS Runtime Environment (ARE) was licensed under GPLv3. For usage within the P4ALL/GPII project, the ARE and dedicated building blocks were relicensed a dual-licensing concept using 
+either the MIT License or the GNU General Public License (GPL) version 3. 
+
+You may use these components under the terms of the MIT License, if no source code (plugins, services, libraries, ...) which is contained in your desired collection of plugins and services is licensed under the 
+GNU General Public License (GPL).
+
+If your desired collection of plugins and services contains source code which is licensed under the GNU General Public License (GPL) the whole work must be licensed under GPL (see GPL v3 license text).
+
+Please have a look at the individual licenses of the AsTeRICS plugins and services. You find the license files in the subfolder /licenses of every plugin or service.
