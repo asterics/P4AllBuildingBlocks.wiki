@@ -62,9 +62,9 @@ The exact details of the interface are still to be defined and could be adapted 
 
 ### License
 Originally, the AsTeRICS Runtime Environment (ARE) was licensed under GPLv3. For usage within the P4ALL/GPII project, the ARE and dedicated building blocks were relicensed a dual-licensing concept using 
-either the MIT License or the GNU General Public License (GPL) version 3. [Read the full license text](https://github.com/asterics/P4AllBuildingBlocks/blob/master/LICENSE_dual.txt)
+either the MIT License or the GNU General Public License (GPL) version 3. [Read the full license text here.](https://github.com/asterics/P4AllBuildingBlocks/blob/master/LICENSE_dual.txt)
 
-## How to apply the dual licensing
+#### How to apply the dual licensing
 You may use these components under the terms of the MIT License, if no source code (plugins, services, libraries, ...) which is contained in your desired collection of plugins and services is licensed under the 
 GNU General Public License (GPL).
 
