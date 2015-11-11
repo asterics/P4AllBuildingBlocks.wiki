@@ -53,7 +53,7 @@ The exact details of the interface are still to be defined and could be adapted 
 * A reduced subset will be available on Linux
 
 ### Languages/Libraries
-* Java (JRE-Version 6,7,8; 32-bit)
+* Java (JRE-Version 7,8; 32-bit)
 * native libraries
 * Equinox OSGI
 
@@ -69,4 +69,4 @@ GNU General Public License (GPL).
 
 If your desired collection of plugins and services contains source code which is licensed under the GNU General Public License (GPL) the whole work must be licensed under GPL (see GPL v3 license text).
 
-Please have a look at the individual licenses of the AsTeRICS plugins and services. You find the license files in the subfolder /licenses of every plugin or service.
+Please have a look at the individual licenses of the AsTeRICS plugins and services. You find the license files in the subfolder **LICENSE** of every plugin or service.
