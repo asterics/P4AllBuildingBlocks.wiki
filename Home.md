@@ -1,4 +1,4 @@
-# Welcome to the P4AllBuildingBlocks!
+#AsTeRICS-P4AllBuildingBlocks - Welcome!
 
 ### Here you will find Information on the AsTeRICS-related Building Blocks provided for the P4All project !
 
