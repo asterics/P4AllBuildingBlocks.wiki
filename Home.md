@@ -4,25 +4,9 @@
 
 The [“Assistive Technology Rapid Integration and Construction Set” (AsTeRICS)](http://www.asterics.org) offers a flexible framework for Assistive Technologies (AT), which can be adapted to the individual abilities of users. AsTeRICS is intended to ease access to different devices such as personal computers, cell phones and smart home devices via one single platform which offers many different input methods. One input method that works well for a user may be used in different contexts – e.g. the same method for accessing the computer mouse function may be used to operate the home stereo. The various capabilities of the AsTeRICS system include PC input device emulation, game control, environmental control applications and utilization of embedded devices. AsTeRICS provides an affordable system for developing user driven AT by combining sensors like webcams, accelerometers, digital switches, sip/puff sensors and special mice/joysticks with basic actuators enabling mouse emulation or homecontrol.
 
-In the course of [P4All (Prosperity-for-All)](http://www.prosperity4all.eu/) project which is partially fundend by the European Commission under the 7th Framework Programme), a mecahnism has been developed to deploy a set of desired AsTeRICS components (so-called Building Blocks) with the most permissive license and lowest overhead / system resource consumption for the desired use cases. For this, a special deployment tool has been developed. This page provides a general overview of the involved tools and technologies. 
+In the course of [P4All (Prosperity-for-All)](http://www.prosperity4all.eu/) project which is partially fundend by the European Commission under the 7th Framework Programme, a mechanism has been developed to deploy a set of desired AsTeRICS components (so-called Building Blocks). In contrast to the original, fully-featured AsTeRICS framework, tailored setups can be created with the most permissive license and with lowest system resource consumption for the desired use cases. For this, a special deployment tool has been developed, which determines the necessary building blocks for a set of use-cases (AsTeRICS models). This page provides a general overview of the involved tools and technologies. 
 
-##Potential Applications
-
-###Choose an input modality best suiting your needs:
-
-* Use a webcam and tracking of face movements to control a computer
-* Use a sip/puff sensor to control a computer
-* Use any joystick, keyboard, special mouse or special AT device as a joystick, keyboard or mouse to control a computer
-* Use EMG/EEG biosignal acquisition to trigger actions
-
-### Home automation
-* Switch on/off light
-* Control TV/Stereo
-* Open/Close door
-* Remote control toys
-* and many more !
-
-## Technologies
+##Involved Technologies and Configruation Steps
 
 The following section explains several important concepts to understand and use the AsTeRICS framework as a whole or individual components in particular. For P4All, 
 
@@ -46,6 +30,24 @@ The AsTeRICS Construction Set consists of many different plugins (components), w
 In the course of P4All a generic bidirectional data interface through a websocket will be provided. This way sensor data can be forwarded to a browser or another application to visualize the data or trigger actions. Vice versa an application can send data to feed in to the AsTeRICS system.
 
 The exact details of the interface are still to be defined and could be adapted to special requirements of implementers if necessary.
+
+
+##Potential Use Cases
+
+###Flexible input modalities for existing applications:
+
+* Use a webcam for tracking of face movements to control a computer's mouse cursor
+* Use a sip/puff sensor to create mouse clicks or keyboard input
+* Use Arduino microcontrolles for interfacing switches or sensors
+* Use any joystick, keyboard, special mouse or special AT device in combination with other sensors
+* Use EEG/EMG/EEG biosignal acquisition devices like OpenEEG or OpenBCI to trigger actions
+
+### Home automation
+* Switch on/off lights using KNX, EnOcean, FS20, ...
+* Control TV/Stereo via universal infrared remote
+* Interface generic devices via Arduino microcontroller
+* Remote control toys
+* and many more !
 
 
 ### Operating System
