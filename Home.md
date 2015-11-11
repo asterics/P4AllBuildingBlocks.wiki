@@ -1,6 +1,6 @@
-#AsTeRICS-P4AllBuildingBlocks - Welcome!
+#AsTeRICS P4AllBuildingBlocks - Welcome!
 
-### Here you will find Information on the AsTeRICS-related Building Blocks provided for the P4All project !
+### Here you find Information on the AsTeRICS-related Building Blocks provided for the P4All project !
 
 The [Assistive Technology Rapid Integration and Construction Set (AsTeRICS)](http://www.asterics.org) offers a flexible framework for Assistive Technologies (AT), which can be adapted to the individual abilities of users. AsTeRICS is intended to ease access to different devices such as personal computers, cell phones and smart home devices via one single platform which offers many different input methods. One input method that works well for a user may be used in different contexts – e.g. the same method for accessing the computer mouse function may be used to operate the home stereo. The various capabilities of the AsTeRICS system include PC input device emulation, game control, environmental control applications and utilization of embedded devices. AsTeRICS provides an affordable system for developing user driven AT by combining sensors like webcams, accelerometers, digital switches, sip/puff sensors and special mice/joysticks with basic actuators enabling mouse emulation or homecontrol.
 
