@@ -14,7 +14,7 @@ The following section explains several important concepts to understand and use 
 
 The AsTeRICS Configuration Suite is a graphical editor for easy building and adapting “Assistive Technologies”. For this purpose you use sensors, actuators and processors, which are included in the software. You can connect these elements and build your own individual setup (also called a “model”), which is specially adapted for your needs, easily and fast. 
 
-![ACS Editor](http://asterics.github.io/AsTeRICS/AsTeRICS-Help/master/ACS-Help/HTML/ACS-misc/img/Running_modus.png)
+![ACS Editor](http://asterics.github.io/AsTeRICS/AsTeRICS-Help/master/ACS-misc/img/Running_modus.png)
 
 For more information on the ACS please refer to the [AsTeRICS User Manual](https://github.com/asterics/AsTeRICS/raw/master/Documentation/UserManual.pdf).
 
