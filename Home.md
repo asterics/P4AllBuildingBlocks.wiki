@@ -14,9 +14,9 @@ The following section explains several important concepts to understand and use 
 
 The AsTeRICS Configuration Suite is a graphical editor for easy building and adapting “Assistive Technologies”. For this purpose you use sensors, actuators and processors, which are included in the software. You can connect these elements and build your own individual setup (also called a “model”), which is specially adapted for your needs, easily and fast. 
 
-[ACS Editor](http://asterics.github.io/AsTeRICS/ACS-Help/HTML/ACS-misc/img/Running_modus.png)
+![ACS Editor](http://asterics.github.io/AsTeRICS/AsTeRICS-Help/master/ACS-Help/HTML/ACS-misc/img/Running_modus.png)
 
-For more information on the ACS please refer to the AsTeRICS User Manual: http://www.asterics.eu/download/UserManual.pdf
+For more information on the ACS please refer to the [AsTeRICS User Manual](https://github.com/asterics/AsTeRICS/raw/master/Documentation/UserManual.pdf).
 
 ###  ARE
 
@@ -24,14 +24,13 @@ The AsTeRICS Runtime Environment is the basic software framework for all AsTeRIC
 
 **Definition Plugin, Port and Event**
 
-The AsTeRICS Construction Set consists of many different plugins, where some of them could be interesting for integration into other assitive applications of software frameworks. These particular plugins have been described in the [P4ALL Developer Space Repository](http://portal.teco.edu/dspace/?q=en), and dedicated deployment setups and demos have been prepared in the [P4All Building Blocks](https://github.com/asterics/P4AllBuildingBlocks) repository.  A plugin can send and receive data via it's output and input ports. This data can be a continous flow of individual values (standard data types are supported: integer, string, boolean, double.) Furthermore, particular Events can be sent or received by plugins via the Event Trigger and Event Listener ports. An Event Listener port waits for an incoming event and can initiate a particular action in the plugin. An Event Trigger port can be used to send an event from the plugin to another one. The internal configuration parameters of a plugin can be influenced via the plugin Properties (which define eg. the mode of operation, a threshold value, or a filename parameter). When used inside the ARE framework, interconnected and configured plugins consitute the overall functionality of the AsTeRICS model. More information can be found in the [AsTeRICS User Manual](http://www.asterics.eu/download/UserManual.pdf).
+The AsTeRICS Construction Set consists of many different plugins, where some of them could be interesting for integration into other assitive applications or software frameworks. These particular plugins have been described in the [P4ALL Developer Space Repository](http://portal.teco.edu/dspace/?q=en), and dedicated deployment setups and demos have been prepared in the [P4All Building Blocks](https://github.com/asterics/P4AllBuildingBlocks) repository.  A plugin can send and receive data via it's output and input ports. This data can be a continous flow of individual values (standard data types are supported: integer, string, boolean, double.) Furthermore, particular Events can be sent or received by plugins via the Event Trigger and Event Listener ports. An Event Listener port waits for an incoming event and can initiate a particular action in the plugin. An Event Trigger port can be used to send an event from the plugin to another one. The internal configuration parameters of a plugin can be influenced via the plugin properties (which define eg. the mode of operation, a threshold value, or a filename parameter). When used inside the ARE framework, interconnected and configured plugins constitute the overall functionality of the AsTeRICS model. More information can be found in the [AsTeRICS User Manual](https://github.com/asterics/AsTeRICS/raw/master/Documentation/UserManual.pdf).
 
 ### Generic Websocket Data Interface
 
 In the course of P4All, a generic bidirectional data interface through a websocket will be provided. Using this interface, sensor data can be forwarded to a browser or another application to visualize the data or trigger actions. Vice versa an application can send data into the AsTeRICS system - for example to trigger actuators like a home control appliance.
 
 The exact details of the interface are still to be defined and could be adapted to special requirements of implementers if necessary.
-
 
 ##Potential Use Cases
 
@@ -51,25 +50,25 @@ The exact details of the interface are still to be defined and could be adapted 
 * and many more !
 
 
-### Operating System
-* Windows XP, Vista, 7, 8
-* A reduced subset will be available on Linux
+### Operating Systems
+* Windows XP, Vista, 7, 8, 10
+* A reduced subset will be available on Linux including Raspberry Pi and Mac OSX
 
 ### Languages/Libraries
 * Java (JRE-Version 7,8; 32-bit)
 * native libraries
-* Equinox OSGI
+* Eclipse Equinox OSGI
 
 ### User Interface
 * Java Swing based UI-elements including buttons, sliders, cellboard, text boxes, edit boxes, bar graphs, ...
 
 ### License
 Originally, the AsTeRICS Runtime Environment (ARE) was licensed under GPLv3. For usage within the P4ALL/GPII project, the ARE and dedicated building blocks were relicensed a dual-licensing concept using 
-either the MIT License or the GNU General Public License (GPL) version 3. [Read the full license text here.](https://github.com/asterics/P4AllBuildingBlocks/blob/master/LICENSE_dual.txt)
+either the MIT License or the GNU General Public License version 3 with CLASSPATH exception. [Read the full license text here.](https://github.com/asterics/P4AllBuildingBlocks/blob/master/LICENSE.txt)
 
 #### How to apply the dual licensing
 You may use these components under the terms of the MIT License, if no source code (plugins, services, libraries, ...) which is contained in your desired collection of plugins and services is licensed under the 
-GNU General Public License (GPL).
+GNU General Public License (GPL). In order for that, you can remove unneeded plugins or services.
 
 If your desired collection of plugins and services contains source code which is licensed under the GNU General Public License (GPL) the whole work must be licensed under GPL (see GPL v3 license text).
 
