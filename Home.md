@@ -72,6 +72,6 @@ GNU General Public License (GPL). In order for that, you can remove unneeded plu
 
 If your desired collection of plugins and services contains source code which is licensed under the GNU General Public License (GPL) the whole work must be licensed under GPL (see GPL v3 license text).
 
-**Please note:** There are also some plugins (e.g. MathEvaluator, VLC) which are GPL **without** CLASSPATH exception, so in this case your license would have to be GPL as well.
+**Please note:** There are also some plugins (e.g. MathEvaluator, VLC) which are **GPL without CLASSPATH** exception, so in this case your license would have to be **GPL** as well.
 
 Please have a look at the individual licenses of the AsTeRICS plugins and services. You find the license files in the subfolder **LICENSE** of every plugin or service.
