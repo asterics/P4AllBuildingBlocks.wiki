@@ -1,6 +1,6 @@
-#AsTeRICS P4AllBuildingBlocks - Welcome!
+#AsTeRICS Building Blocks
 
-### On this page you will find information about the AsTeRICS-related Building Blocks provided for the P4All project !
+### On this page you will find information about the AsTeRICS-related Building Blocks provided for the [P4All project](http://www.prosperity4all.eu/)!
 
 The [Assistive Technology Rapid Integration and Construction Set (AsTeRICS)](http://www.asterics.org) offers a flexible framework for Assistive Technologies (AT), which can be adapted to the individual abilities of users. AsTeRICS is intended to ease access to different devices such as personal computers, cell phones and smart home devices via one single platform which offers many different input methods. One input method that works well for a user may be used in different contexts – e.g. the same method for accessing the computer mouse function may be used to operate the home stereo. The various capabilities of the AsTeRICS system include PC input device emulation, game control, environmental control applications and utilization of embedded devices. AsTeRICS provides an affordable system for developing user driven AT by combining sensors like webcams, accelerometers, digital switches, sip/puff sensors and special mice/joysticks with basic actuators enabling mouse emulation or homecontrol.
 
@@ -64,7 +64,7 @@ The exact details of the interface are still to be defined and could be adapted 
 
 ### License
 Originally, the AsTeRICS Runtime Environment (ARE) was licensed under GPLv3. For usage within the P4ALL/GPII project, the ARE and dedicated building blocks were relicensed a dual-licensing concept using 
-either the MIT License or the GNU General Public License version 3 with CLASSPATH exception. [Read the full license text here.](https://github.com/asterics/P4AllBuildingBlocks/blob/master/LICENSE.txt)
+either the MIT License or the GNU General Public License version 3 with CLASSPATH exception. Nevertheless some plugins are still GPLv3. [Read the full license text here.](https://github.com/asterics/P4AllBuildingBlocks/blob/master/LICENSE.txt)
 
 #### How to apply the dual licensing
 You may use these components under the terms of the MIT License, if no source code (plugins, services, libraries, ...) which is contained in your desired collection of plugins and services is licensed under the 
